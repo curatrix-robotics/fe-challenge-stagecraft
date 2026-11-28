@@ -1,4 +1,4 @@
-# Stagecraft — Senior Frontend Engineering Challenge
+# Stagecraft — Frontend Engineering Challenge
 
 Welcome! **Stagecraft** is an interactive 2D theatrical stage-lighting and cue choreography editor. Lighting designers use it to position beam polygons on a stage floorplan, sequence lighting cues across hardware tracks on a timeline, and wire trigger dependencies between cues.
 
