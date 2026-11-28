@@ -13,7 +13,7 @@ This repository contains an early working prototype. The layout and visual contr
 1. **Diagnose** why the current state architecture fails across the workflows below.
 2. **Refactor** the state model, interaction/gesture lifecycle, constraint enforcement, and history system so all invariants hold reliably across every view (Canvas, Timeline, Outliner, Inspector, and Keyboard Shortcuts).
 3. **Verify** your architecture with automated tests covering the core invariants and tricky edge cases.
-4. **Document** your design decisions briefly in an `ARCHITECTURE.md` file (state topology, gesture state machine, undo/redo design, performance isolation, and trade-offs you made within the timebox).
+4. **Document** your design decisions briefly in your Pull Request description (or in an `ARCHITECTURE.md` file) — covering state topology, gesture state machine, undo/redo design, performance isolation, and trade-offs made within the timebox.
 
 > You are free to keep zero additional dependencies or install any state library you genuinely believe fits the problem (e.g., Zustand, XState, Immer, etc.). We care far more about **how you model state and transitions** than which library you pick.
 
@@ -88,9 +88,16 @@ You should make all baseline tests pass **and** add focused unit/integration tes
 
 ---
 
-## Submission Checklist
+## How to Submit
+
+1. Create a new branch from `main` (e.g. `git checkout -b solution/<your-name>`). Please do not push directly to `main`.
+2. Implement your refactoring, fixes, and tests on that branch.
+3. Push your branch and **open a Pull Request against `main`**.
+4. Include a brief architectural summary in your PR description (or in an `ARCHITECTURE.md` file) covering your state model, gesture lifecycle, invariant enforcement, performance isolation, and any trade-offs made within the timebox.
+
+### Submission Checklist
 
 - All tests pass (`npm test`)
 - TypeScript checks pass (`npm run typecheck`)
 - Production build succeeds (`npm run build`)
-- Brief `ARCHITECTURE.md` explaining your state architecture, key invariants, and trade-offs
+- Pull Request opened against `main` with architectural summary and trade-offs
